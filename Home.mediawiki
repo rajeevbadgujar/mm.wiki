@@ -1,0 +1,13 @@
+The application provides APIs for complete management of money in stocks markets. The major workflows are:
+
+1. Entry of Money deployed in markets
+2. Entry of Money taken out of the markets
+3. Entry of Stocks purchase
+4. Entry of Stocks sell
+5. Track the short term capital gains
+6. Track the long term capital gains
+7. Adjust the average price of stocks upon partial exit
+8. Detect tax loss harvesting opportunities
+9. Show absolute money invested in the markets for a given duration. Consider the money invested and taken out during that period.
+10. Show returns over a given period relative to purchase and sell prices
+11. Show absolute returns based on absolute money invested
